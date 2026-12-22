@@ -167,6 +167,7 @@ If you have suggestions for new resources, improvements to methodologies, or cor
 | 2026 |  CVPR  | PAGaS | [PAGaS: Pixel-Aligned 1DoF Gaussian Splatting for Depth Refinement](https://arxiv.org/abs/2604.22129) | [Project](https://davidrecasens.github.io/pagas/) | [GitHub](https://github.com/UZ-SLAMLab/pagas) |
 | 2026 |  CVPR  | QVGGT | [QVGGT: Post-Training Quantized Visual Geometry Grounded Transformer](https://arxiv.org/abs/2605.31124) | [Project](https://ddsacu.github.io/QVGGT/) | [GitHub](https://github.com/DDsacu/QVGGT) |
 | 2026 |  ECCV  | BLASt3R | [BLASt3R: Bundle Adjustment of Any Image Set with Multi-View Matching and Monocular Priors](https://arxiv.org/abs/2609.05210) | [Project](https://europe.naverlabs.com/research/publications/blast3r-bundle-adjustment-of-any-image-set-with-multi-view-matching-and-monocular-priors/) | [GitHub](https://github.com/naver/blast3r) |
+| 2026 | arXiv | Ψ-0.6 | [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) | [Project](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) | [GitHub](https://github.com/neuroailab/psi-0.6) |
 
 
 

@@ -71,6 +71,7 @@ If you have suggestions for new resources, improvements to methodologies, or cor
 | 2025 | CVPR | Video Depth Anything | [Video Depth Anything: Consistent Depth Estimation for Super-Long Videos](https://arxiv.org/abs/2501.12375) | [Project](https://videodepthanything.github.io/)  | [GitHub](https://github.com/DepthAnything/Video-Depth-Anything) |
 | 2025 |  | StereoAdapter | [StereoAdapter: Adapting Stereo Depth Estimation to Underwater Scenes](https://arxiv.org/abs/2509.16415) | [Project](https://aigeeksgroup.github.io/StereoAdapter/)  | [GitHub](https://github.com/AIGeeksGroup/StereoAdapter) |
 | 2025 |  | MDA | [Modeling Depth Ambiguity: A Mixture-Density Representation for Flying-Point-Free Depth Estimation](https://arxiv.org/abs/2606.02552) | [Project](https://biansy000.github.io/mda-site/#)  | [GitHub](https://github.com/biansy000/MDA) |
+| 2026 | arXiv | ZWM | [Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333) | | [GitHub](https://github.com/awwkl/ZWM) |
 
 
 ### Camera pose estimation
